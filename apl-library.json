@@ -1,0 +1,20 @@
+{
+  "name": "google_metrax",
+  "package": "google-metrax",
+  "version": "1.0.0",
+  "title": "مكتبة google_metrax للغة APL",
+  "description": "مكتبة google_metrax للغة APL. كلمات عربية للغة APL تلف حزمة metrax.",
+  "entry": "google_metrax_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "google-metrax"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "google_metrax"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-google_metrax"
+}
