@@ -1,11 +1,11 @@
-# مكتبة google_metrax للغة APL
+# مكتبة metrax للغة APL
 
-مكتبة google_metrax للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `metrax`.
+مكتبة metrax للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `metrax`.
 
 ## التثبيت
 
 ```
-عمار مكتبة تحميل google_metrax
+عمار مكتبة تحميل metrax
 ```
 
 أو من داخل مشروعك:
