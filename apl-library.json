@@ -1,9 +1,9 @@
 {
-  "name": "google_metrax",
+  "name": "metrax",
   "package": "google-metrax",
   "version": "1.0.0",
-  "title": "مكتبة google_metrax للغة APL",
-  "description": "مكتبة google_metrax للغة APL. كلمات عربية للغة APL تلف حزمة metrax.",
+  "title": "مكتبة metrax للغة APL",
+  "description": "مكتبة metrax للغة APL. كلمات عربية للغة APL تلف حزمة metrax.",
   "entry": "google_metrax_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
