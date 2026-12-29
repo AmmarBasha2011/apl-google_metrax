@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة metrax للغة APL
 
 مكتبة metrax للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `metrax`.
